@@ -16,8 +16,6 @@ The main message is that a high national internet-access figure does not mean th
 
 ## 2. Suggested Presentation Flow
 
-The group can follow the sections below while using the poster as the main visual aid.
-
 1. **Introduction and research question**
    - Introduce the topic of digital connectivity in Pakistan.
    - Present the central question: Is Pakistan equally digitally connected, or does access depend on location and gender?
@@ -54,20 +52,7 @@ The group can follow the sections below while using the poster as the main visua
    - Explain why reliable predictive analysis was not appropriate with only one survey period of aggregate percentages.
    - End with the central conclusion: Pakistan's digital progress should focus not only on increasing overall access, but also on making access more equal.
 
-## 3. Suggested Speaking Roles
-
-The following is a suggested division. The group can change it to match each member's preparation and the presentation time allowed by the instructor.
-
-| Member | Suggested section |
-|---|---|
-| Rawah Khan | Introduction, research question, and overview of the data and methods |
-| Zaid Shibli | Main findings: national internet access and urban-rural differences |
-| Ali Abdul Khaliq | Gender and provincial differences, plus reported barriers |
-| Zainab Nawaz Sial | Possible solutions, 2030 suggested target, limitations, and conclusion |
-
-Each member should refer to the relevant part of the poster while speaking. Members should avoid reading every line directly from the poster; they should explain what the figures mean in their own words.
-
-## 4. Key Figures to Remember
+## 3. Key Figures to Remember
 
 | Finding | Result |
 |---|---:|
@@ -84,7 +69,7 @@ Each member should refer to the relevant part of the poster while speaking. Memb
 
 **Important:** Keep the measures clear when presenting. The 70% figure refers to household internet access. The 69% and 31% figures refer to individual male and female mobile ownership. The 7% figure refers to combined computer-related use. These are not the same indicator.
 
-## 5. Questions the Group Should Be Ready to Answer
+## 4. Questions the Group Should Be Ready to Answer
 
 - Why did the group choose digital connectivity as its topic?
 - Why was the PBS HIES 2024–25 Social Report selected?
@@ -96,10 +81,9 @@ Each member should refer to the relevant part of the poster while speaking. Memb
 - Is the 75% target an official government target?
 - What are the main limitations of the data?
 
-## 6. Presentation Checklist
+## 5. Presentation Checklist
 
 - [ ] All four members understand the research question and main findings.
-- [ ] Each member knows their speaking section.
 - [ ] The group has checked that all figures spoken aloud match the poster and analysis.
 - [ ] The group can explain the difference between household-level and individual-level indicators.
 - [ ] The 2030 figure is described as a suggested target, not a forecast or official target.
